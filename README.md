@@ -1,8 +1,13 @@
 # Gotham Sentinel
 
 ## "Hey yourself! I'm just having fun with Rust"
+------------------------------------------------------
+ Rust has High-level features and at the same time gives us Low-level control
 
-A multi-threaded command-line log analyzer and latency anomaly detector written in Rust. Built to process structured application logs concurrently, surface latency bottlenecks, and aggregate operational metrics with minimal memory overhead.
+-------------------------------------------------------
+Gotham Sentinel: 
+
+A multi-threaded command-line log analyzer and latency anomaly detector written in Rust. Intended to process structured application logs concurrently, surface latency bottlenecks, and aggregate operational metrics with minimal memory overhead.
 
 ## Features
 
