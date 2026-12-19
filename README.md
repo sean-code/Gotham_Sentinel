@@ -1,6 +1,6 @@
 # Gotham Sentinel
 
-## "I'm just having fun with Rust"
+## "Hey yourself! I'm just having fun with Rust"
 
 A multi-threaded command-line log analyzer and latency anomaly detector written in Rust. Built to process structured application logs concurrently, surface latency bottlenecks, and aggregate operational metrics with minimal memory overhead.
 
